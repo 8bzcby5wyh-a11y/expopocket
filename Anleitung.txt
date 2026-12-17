@@ -1,0 +1,19 @@
+PocketPlay 2.2 | Testversion für Expo Go
+
+Windows
+1. Im bisherigen Startfenster Strg+C drücken. Den alten Projektordner als Sicherung behalten.
+2. ZIP entpacken. Bei Version 2.1 den Inhalt des neuen PocketPlay-Ordners in den bisherigen Projektordner kopieren und gleichnamige Dateien ersetzen. node_modules behalten. Bei einer Neuinstallation im neuen Ordner Installation.bat starten.
+3. Start.bat öffnen und mit der iPhone-Kamera den QR-Code scannen. Unter Einstellungen steht PocketPlay 2.2.
+Die lokalen Listen liegen in Expo Go. Ein anderer Projektpfad kann einen anderen Speicherbereich öffnen. Wichtige Links vorher sichern.
+
+Auf dem iPhone testen
+• Nach „Zürich 4K“ suchen. Erkannte Ergebnisse erscheinen als breite Karten mit Lesezeichen und Menü. Zum Aktualisieren nach unten ziehen. Über Optionen → Videokarten lässt sich die Webansicht für die aktuelle Seite einschalten.
+• Ein normales Video im Hochformat öffnen. Wenn nötig im Player auf Play tippen. Unter dem Video die Aktionszeile nach links wischen, um Sprungweite und Tempo zu nutzen. Über ... kannst du Videos in lokale Playlists aufnehmen oder mit Zeitmarke teilen.
+• Über den Pfeil oben links oder durch Ziehen der oberen Leiste nach unten verkleinern. In die Mitte des kleinen Videos tippen, um es zu vergrössern. × schliesst den Player. Shorts beendet ihn ebenfalls.
+• Über + eine lokale Playlist erstellen. Unter Mein PocketPlay findest du Verlauf, Weiterschauen, Merkliste und Playlists.
+• Der Daumen öffnet die YouTube-Ansicht. Dort selbst liken oder abonnieren. Die Kommentartaste versucht, das Kommentarfeld zu öffnen. Falls nötig in der YouTube-Ansicht auf Kommentare tippen.
+
+Grenzen
+Die App übernimmt erkennbare Videodaten von YouTube. Es gibt keine eigene Datenbank mit YouTube-Videos. Bei leerem Startfeed zuerst die Suche nutzen. Falls YouTube eine andere Seitenstruktur, eine Anmeldung oder eine Abfrage zeigt, kann die Webseite sichtbar bleiben. Kartenauswahl und Metadaten können unvollständig sein. Shorts-Wiedergabe, Kontofunktionen, Kommentare und Videoplayer bleiben Webinhalte. Keine automatische stumme Vorschau. Kein Werbeblocker. Google kann die Anmeldung einschränken. Die Miniplayer-Position hängt vom Webplayer ab. Kein systemweites Bild-in-Bild.
+Verlauf, Merkliste und Playlists sind lokal. Aufrufe und Suchen gehen an YouTube. Bilder kommen von YouTube und Google. Die Verlaufseinstellung gilt nur für PocketPlay.
+iOS-Bundle exportiert, 17 Logikprüfungen sowie Browserprüfungen mit simulierten Inhalten bestanden. Kein Test auf einem echten iPhone. Keine signierte IPA. Die Abhängigkeiten sind gegenüber 2.1 unverändert, einschliesslich der sechs damals von npm gemeldeten moderaten Funde.

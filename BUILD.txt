@@ -1,0 +1,6 @@
+PocketPlay 2.2 für ein echtes iPhone
+Alle entpackten Dateien direkt ins Hauptverzeichnis eines privaten GitLab-Projekts legen. codemagic.yaml muss neben package.json liegen. Keine Zugangsdaten hochladen.
+Bei Codemagic GitLab verbinden und das Projekt hinzufügen. codemagic.yaml auswählen und den Workflow PocketPlay 2.2 unsigned iPhone starten. Vorher das verfügbare Mac-Kontingent prüfen.
+Nach erfolgreichem Build unter Artifacts die Datei PocketPlay-2.2-unsigned.ipa herunterladen. Die Datei benötigt noch eine Signatur, beispielsweise über Sideloadly auf Windows.
+Alternativ auf einem Mac mit Xcode, CocoaPods und Node 22.14 oder neuer im entpackten Ordner bash build-ios.sh ausführen. Das Ergebnis liegt im Ordner output.
+Der Build wurde unter Linux vorbereitet. Der Xcode-Lauf steht aus.
